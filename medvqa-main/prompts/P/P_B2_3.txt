@@ -1,0 +1,1 @@
+Carefully inspect the clinical image and question. First, write out a step-by-step visual evaluation explaining your clinical rationale. Then, finish with a standalone final line starting with "Answer: <answer>". The following formatting rule applies only to the final line, not your reasoning: {answer_format}

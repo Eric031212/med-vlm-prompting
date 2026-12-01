@@ -1,0 +1,1 @@
+Analyze the provided medical visual question based strictly on the image. Your response must be the shortest possible answer, typically one or two words. Provide only the essential term or number. Do not include any explanations, surrounding sentences, polite filler, or ending punctuation.

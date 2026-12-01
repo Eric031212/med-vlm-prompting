@@ -1,0 +1,17 @@
+\begin{tabular}{@{}l@{\hspace{9pt}}r@{\hspace{5pt}}r@{\hspace{5pt}}r@{\hspace{9pt}}r@{\hspace{5pt}}r@{\hspace{5pt}}r@{\hspace{9pt}}r@{\hspace{5pt}}r@{\hspace{5pt}}r@{}}
+\toprule
+ & \multicolumn{3}{c}{VQA-RAD} & \multicolumn{3}{c}{SLAKE} & \multicolumn{3}{c}{PathVQA}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+Model & acc. & ref. & ans.\ ($n$) & acc. & ref. & ans.\ ($n$) & acc. & ref. & ans.\ ($n$)\\
+\midrule
+Gemma 3 4B & 5.4 & 81.5 & 29.2 (65) & 5.2 & 79.4 & 25.1 (219) & 1.3 & 59.6 & 3.2 (404)\\
+MedGemma 1.5 4B & 6.3 & 18.8 & 7.7 (285) & 9.6 & 13.3 & 11.1 (920) & 4.0 & 25.2 & 5.2 (748)\\
+\addlinespace[3pt]
+Qwen2.5-VL 7B & 2.0 & 96.6 & 58.3 (12) & 0.4 & 97.5 & 14.8 (27) & 1.0 & 96.6 & 29.4 (34)\\
+HuatuoGPT-Vision 7B & 4.0 & 92.3 & 51.9 (27) & 2.5 & 94.5 & 44.8 (58) & 0.6 & 97.8 & 27.3 (22)\\
+Lingshu 7B$^{\dagger}$ & 16.8 & 43.3 & 29.6 (199) & 8.4 & 48.3 & 16.2 (549) & 4.5 & 76.2 & 18.9 (238)\\
+\addlinespace[3pt]
+Gemma 3 27B & 1.1 & 97.4 & 44.4 (9) & 0.0 & 98.8 & 0.0 (13) & 1.8 & 92.9 & 25.4 (71)\\
+MedGemma 27B & 6.0 & 82.3 & 33.9 (62) & 1.5 & 92.6 & 20.5 (78) & 8.1 & 77.8 & 36.5 (222)\\
+\bottomrule
+\end{tabular}

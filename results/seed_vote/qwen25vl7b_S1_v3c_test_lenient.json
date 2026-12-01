@@ -1,0 +1,106 @@
+{
+  "mode": "self_seeds",
+  "model": "qwen25vl7b",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "strategy": "S1",
+  "tag": "v3c",
+  "split": "test",
+  "metric": "lenient",
+  "generated_at": "2026-10-31T00:50:00.697011+00:00",
+  "datasets": {
+    "vqarad": {
+      "n": 351,
+      "accuracy": {
+        "B4_seed_vote": 0.5527065527065527,
+        "greedy": 0.5612535612535613,
+        "oracle": 0.6467236467236467
+      },
+      "seed_accuracy": {
+        "s1": 0.5612535612535613,
+        "s2": 0.49572649572649574,
+        "s3": 0.5641025641025641
+      },
+      "seed_mean": 0.540360873694207,
+      "seed_sd": 0.038680744262898956,
+      "tie_rate": 0.12535612535612536,
+      "unanimous_rate": 0.584045584045584,
+      "all_abstain": 0,
+      "vote_minus_greedy": {
+        "a": "B4_seed_vote",
+        "b": "greedy",
+        "field": "strict",
+        "n_questions": 351,
+        "n_images": 185,
+        "difference": -0.008547008547008548,
+        "ci95": [
+          -0.03880597014925373,
+          0.020958083832335328
+        ]
+      }
+    },
+    "slake": {
+      "n": 1061,
+      "accuracy": {
+        "B4_seed_vote": 0.58435438265787,
+        "greedy": 0.5937794533459001,
+        "oracle": 0.6616399622997172
+      },
+      "seed_accuracy": {
+        "s1": 0.5815268614514609,
+        "s2": 0.5749293119698398,
+        "s3": 0.5739868049010367
+      },
+      "seed_mean": 0.5768143261074458,
+      "seed_sd": 0.004108293066485129,
+      "tie_rate": 0.08199811498586239,
+      "unanimous_rate": 0.6154571159283695,
+      "all_abstain": 0,
+      "vote_minus_greedy": {
+        "a": "B4_seed_vote",
+        "b": "greedy",
+        "field": "strict",
+        "n_questions": 1061,
+        "n_images": 96,
+        "difference": -0.00942507068803016,
+        "ci95": [
+          -0.022163120567375887,
+          0.0029296875
+        ]
+      }
+    },
+    "pathvqa": {
+      "n": 1000,
+      "accuracy": {
+        "B4_seed_vote": 0.348,
+        "greedy": 0.34,
+        "oracle": 0.433
+      },
+      "seed_accuracy": {
+        "s1": 0.348,
+        "s2": 0.347,
+        "s3": 0.342
+      },
+      "seed_mean": 0.3456666666666666,
+      "seed_sd": 0.0032145502536642897,
+      "tie_rate": 0.177,
+      "unanimous_rate": 0.502,
+      "all_abstain": 0,
+      "vote_minus_greedy": {
+        "a": "B4_seed_vote",
+        "b": "greedy",
+        "field": "strict",
+        "n_questions": 1000,
+        "n_images": 559,
+        "difference": 0.008,
+        "ci95": [
+          -0.006355932203389831,
+          0.022682445759368838
+        ]
+      }
+    }
+  }
+}

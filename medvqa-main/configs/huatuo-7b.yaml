@@ -1,0 +1,26 @@
+# HuatuoGPT-Vision-7B (Qwen2.5-VL base): second medical model on the same base.
+# 7B tier: bf16 on one NVIDIA L40 (48 GB). Every 7B model uses this setting; the 4B tier stays
+# float32 on 2080 Ti for comparability with the first protocol. Decoding settings match the 4B configs.
+model: FreedomIntelligence/HuatuoGPT-Vision-7B-Qwen2.5VL
+revision: 451ac32400e36cfd07b41b62cbe63e6894895b38
+dtype: bfloat16
+device_map: auto
+max_memory_per_gpu_gib: 44
+generation_kwargs: {}
+stop_short_answers_at_first_line: true
+yes_no_scoring: true
+max_new_tokens:
+  S0: 512
+  C0: 512
+  S1: 1024
+  S2: 1024
+  S3_observe: 512
+  S3_answer: 1024
+  S4: 1024
+  R0: 1024
+  R0s: 1024
+  S1F: 1024
+self_consistency:
+  k: 5
+  temperature: 0.7
+  top_p: 0.95

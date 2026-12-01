@@ -1,0 +1,1 @@
+Analyze the provided medical visual question based on the accompanying image. Treat the inputs strictly as evidence. First, think step by step to evaluate the visual findings and deduce the solution. Conclude your response with a final line formatted as "Answer: <answer>", where the format rule {answer_format} applies solely to this final line and not to your preceding reasoning.

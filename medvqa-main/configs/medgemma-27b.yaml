@@ -1,0 +1,29 @@
+# MedGemma 27B (multimodal) on 2x L40 (bf16). Same settings as configs/gemma3-27b.yaml, so only the weights differ.
+model: google/medgemma-27b-it
+revision: 2d3e00ea38b50018bf5dd3aa1009457cd2d5a48f
+dtype: bfloat16
+device_map: auto
+max_memory_per_gpu_gib: 40
+generation_kwargs: {}
+# v2 (dev): short-answer caps 32 -> 64. v3 (dev): every final-answer stage gets 1024 (the pilot's value), because
+# MedGemma sometimes opens a thought segment before answering and 64 tokens cut it off (17 S3 answers).
+# v5 (dev): stop short-answer stages after the first answer line (MedGemma looped to the cap on
+# 11/200 SLAKE S1 answers; only the first line is ever parsed), and record yes/no log-probabilities.
+# v6 (dev): a bare "answer" label line does not count as the first answer line.
+stop_short_answers_at_first_line: true
+yes_no_scoring: true
+max_new_tokens:
+  S0: 512
+  C0: 512
+  S1: 1024
+  S2: 1024
+  S3_observe: 512
+  S3_answer: 1024
+  S4: 1024
+  R0: 1024
+  R0s: 1024
+  S1F: 1024
+self_consistency:
+  k: 5
+  temperature: 0.7
+  top_p: 0.95

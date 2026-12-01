@@ -1,0 +1,5 @@
+model,strategy,layer,n,n_images,looked_right_%,placebo_looked_right_%,lookright_minus_placebo,lo,hi,p,LR_AR,LR_AW,LW_AR,LW_AW,acc_looked_right_%,acc_looked_wrong_%,acc_diff,acc_diff_lo,acc_diff_hi,errors_looked_wrong_%,share_lo,share_hi,errors_placebo_wrong_%
+gemma3-27b,S1,last,337,87,19.3,21.4,-2.1,-10.1,5.9,0.67072,21,44,116,156,32.3,42.6,-10.3,-23.2,3.6,78.0,69.7,85.4,72.5
+gemma3-27b,S1,last4,337,87,45.7,29.1,16.6,6.0,27.0,0.00285,49,105,88,95,31.8,48.1,-16.3,-25.4,-6.9,47.5,37.7,57.0,65.0
+medgemma27b,S1,last,336,87,59.5,28.9,30.7,19.2,41.9,5e-05,103,97,77,59,51.5,56.6,-5.1,-15.9,5.4,37.8,28.7,48.0,67.3
+medgemma27b,S1,last4,335,87,76.7,22.4,54.3,44.8,63.3,5e-05,135,122,45,33,52.5,57.7,-5.2,-18.1,7.3,21.3,13.8,29.6,75.5

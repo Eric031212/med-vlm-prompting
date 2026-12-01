@@ -1,0 +1,1 @@
+Review the medical image and answer the associated research question strictly according to the visual evidence. Requirements: 1. Answer with exactly one word: "yes" or "no". 2. Provide zero supplementary text or symbols. Adherence to this single-word output constraint is essential for automated benchmark parsing.

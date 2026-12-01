@@ -1,0 +1,1 @@
+Work through the medical question methodically. Document your visual findings and deduction step by step. Conclude your output with a definitive final line starting with "Answer: <answer>". The specification {answer_format} applies only to the final line, never to the earlier reasoning.

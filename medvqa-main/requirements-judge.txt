@@ -1,0 +1,5 @@
+# LLM judge (Gemini API) and the analysis scripts; no GPU needed.
+google-genai==2.29.0
+numpy>=1.26
+pillow==12.3.0
+PyYAML==6.0.3

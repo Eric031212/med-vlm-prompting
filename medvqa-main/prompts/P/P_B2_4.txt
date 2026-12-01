@@ -1,0 +1,1 @@
+Perform a step-by-step analysis of the medical image to answer the associated question. Detail your clinical reasoning first. Afterwards, print a terminal line in the structure "Answer: <answer>". Only this final line must comply with the style constraint {answer_format}; your reasoning should remain unrestricted.

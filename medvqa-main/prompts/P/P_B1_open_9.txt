@@ -1,0 +1,5 @@
+Instructions:
+1. Review the medical image and question.
+2. State only the shortest possible answer, typically one or two words.
+3. Do not add any explanatory text or prose.
+4. Do not include a period at the end.

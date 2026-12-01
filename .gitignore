@@ -1,0 +1,11 @@
+# Data, model outputs and working files are not part of this repository
+medvqa-main/data/
+medvqa-main/runs/
+medvqa-main/judge/
+medvqa-main/analysis/
+medvqa-main/attention/
+medvqa-main/reports/
+__pycache__/
+*.pyc
+.DS_Store
+.venv*/

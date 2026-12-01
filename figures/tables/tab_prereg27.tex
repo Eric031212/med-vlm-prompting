@@ -1,0 +1,19 @@
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+ & Contrast & Model & VQA-RAD & SLAKE & PathVQA\\
+\midrule
+H1 & B1 $-$ B0: 27B $-$ 4B & Gemma 3 & $+7.1$ {\scriptsize$[+0.5,+14.2]$} & $+0.9$ {\scriptsize$[-1.7,+3.6]$} & $-0.8$ {\scriptsize$[-3.8,+2.3]$}\\
+ &  & MedGemma & $\mathbf{-20.8}$ {\scriptsize$[-26.5,-15.0]$} & $\mathbf{-6.9}$ {\scriptsize$[-9.5,-4.2]$} & $\mathbf{-16.3}$ {\scriptsize$[-19.4,-13.3]$}\\
+\addlinespace[3pt]
+H2 & B2 $-$ B1 & Gemma 3 & $-2.6$ {\scriptsize$[-7.5,+2.3]$} & $-0.2$ {\scriptsize$[-2.2,+2.0]$} & $-1.8$ {\scriptsize$[-3.8,+0.3]$}\\
+ &  & MedGemma & $-4.6$ {\scriptsize$[-8.9,+0.0]$} & $\mathbf{-11.0}$ {\scriptsize$[-14.0,-8.2]$} & $-4.0$ {\scriptsize$[-6.6,-1.4]$}\\
+ & B3s $-$ B1 & Gemma 3 & $-2.3$ {\scriptsize$[-5.6,+1.0]$} & $+0.0$ {\scriptsize$[-1.5,+1.6]$} & $-1.9$ {\scriptsize$[-3.8,+0.1]$}\\
+ &  & MedGemma & $-5.1$ {\scriptsize$[-9.4,-1.1]$} & $\mathbf{-5.4}$ {\scriptsize$[-7.8,-3.0]$} & $\mathbf{-5.9}$ {\scriptsize$[-8.7,-3.2]$}\\
+\addlinespace[3pt]
+H3 & at B0 & MedG. $-$ Gemma 3 & $\mathbf{+30.5}$ {\scriptsize$[+24.5,+36.5]$} & $\mathbf{+21.1}$ {\scriptsize$[+17.6,+24.4]$} & $\mathbf{+16.5}$ {\scriptsize$[+13.5,+19.5]$}\\
+ & at B1 & MedG. $-$ Gemma 3 & $+4.6$ {\scriptsize$[-1.4,+10.5]$} & $\mathbf{+9.5}$ {\scriptsize$[+6.6,+12.5]$} & $-1.4$ {\scriptsize$[-4.3,+1.5]$}\\
+\addlinespace[3pt]
+H4 & swap rate: 27B $-$ 4B & Gemma 3 & $+9.7$ {\scriptsize$[-29.7,+44.8]$} & $+28.4$ {\scriptsize$[+6.4,+50.7]$} & --\\
+ &  & MedGemma & $-34.2$ {\scriptsize$[-56.3,-9.7]$} & $\mathbf{-50.0}$ {\scriptsize$[-66.9,-30.2]$} & --\\
+\bottomrule
+\end{tabular}

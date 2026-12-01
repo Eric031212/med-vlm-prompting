@@ -1,0 +1,1 @@
+Review the given clinical scan and question as raw data. First, explain what you observe using step-by-step reasoning to derive the answer. Finally, output a separate concluding line stating "Answer: <answer>". Adhere to this requirement only for the final line, never your preceding thoughts: {answer_format}

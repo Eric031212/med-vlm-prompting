@@ -1,0 +1,135 @@
+{
+  "run_id": "medgemma27b-vqarad-test-v3h",
+  "source": "third experiment/analysis/reparse_source/runs/medgemma27b-vqarad-test-v3h",
+  "subset": "test_untouched",
+  "judge_model": "gemini-3.5-flash-lite",
+  "protocol_sha256": "315eedd52cb151564f7cca19c711c98927ea4db52eaaea776aba50b6acf4b7bc",
+  "frozen": true,
+  "generated_at": "2026-11-05T04:53:47.068326+00:00",
+  "strategies": {
+    "B3s": {
+      "n": 351,
+      "strict": 0.5128205128205128,
+      "lenient": 0.5470085470085471,
+      "lenient_by_answer_type": {
+        "CLOSED": 0.6933962264150944,
+        "OPEN": 0.3237410071942446
+      },
+      "routes": {
+        "yes_no_wrong": 46,
+        "strict": 180,
+        "failed": 40,
+        "judge": 85
+      },
+      "judge_labels": {
+        "not_equivalent": 52,
+        "partially_equivalent": 21,
+        "equivalent": 12
+      },
+      "pending": 0
+    },
+    "B5": {
+      "n": 351,
+      "strict": 0.037037037037037035,
+      "lenient": 0.042735042735042736,
+      "lenient_by_answer_type": {
+        "CLOSED": 0.05188679245283019,
+        "OPEN": 0.02877697841726619
+      },
+      "routes": {
+        "failed": 322,
+        "strict": 13,
+        "judge": 10,
+        "yes_no_wrong": 6
+      },
+      "judge_labels": {
+        "equivalent": 2,
+        "not_equivalent": 5,
+        "partially_equivalent": 3
+      },
+      "pending": 0
+    },
+    "C0": {
+      "n": 351,
+      "strict": 0.04843304843304843,
+      "lenient": 0.05982905982905983,
+      "lenient_by_answer_type": {
+        "CLOSED": 0.07075471698113207,
+        "OPEN": 0.04316546762589928
+      },
+      "routes": {
+        "failed": 279,
+        "judge": 51,
+        "strict": 17,
+        "yes_no_wrong": 4
+      },
+      "judge_labels": {
+        "not_equivalent": 45,
+        "equivalent": 4,
+        "partially_equivalent": 2
+      },
+      "pending": 0
+    },
+    "S0": {
+      "n": 351,
+      "strict": 0.5555555555555556,
+      "lenient": 0.603988603988604,
+      "lenient_by_answer_type": {
+        "CLOSED": 0.7735849056603774,
+        "OPEN": 0.34532374100719426
+      },
+      "routes": {
+        "yes_no_wrong": 43,
+        "judge": 113,
+        "strict": 195
+      },
+      "judge_labels": {
+        "not_equivalent": 75,
+        "partially_equivalent": 21,
+        "equivalent": 17
+      },
+      "pending": 0
+    },
+    "S1": {
+      "n": 351,
+      "strict": 0.5669515669515669,
+      "lenient": 0.5982905982905983,
+      "lenient_by_answer_type": {
+        "CLOSED": 0.7688679245283019,
+        "OPEN": 0.3381294964028777
+      },
+      "routes": {
+        "yes_no_wrong": 44,
+        "judge": 108,
+        "strict": 199
+      },
+      "judge_labels": {
+        "not_equivalent": 67,
+        "equivalent": 11,
+        "partially_equivalent": 30
+      },
+      "pending": 0
+    },
+    "S2": {
+      "n": 351,
+      "strict": 0.5641025641025641,
+      "lenient": 0.6125356125356125,
+      "lenient_by_answer_type": {
+        "CLOSED": 0.7547169811320755,
+        "OPEN": 0.39568345323741005
+      },
+      "routes": {
+        "yes_no_wrong": 44,
+        "strict": 198,
+        "judge": 99,
+        "failed": 10
+      },
+      "judge_labels": {
+        "partially_equivalent": 22,
+        "equivalent": 17,
+        "not_equivalent": 60
+      },
+      "pending": 0
+    }
+  }
+}

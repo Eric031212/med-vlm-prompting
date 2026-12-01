@@ -1,0 +1,7 @@
+model,dataset,branch,picked,dev_acc,test_acc,test_minus_original,lo,hi,test_minus_S1,lo_S1,hi_S1
+gemma3-4b,vqarad,P2,P2.7,38.0,45.6,2.8,-1.9,7.6,3.1,-1.9,8.1
+gemma3-4b,slake,P2,P2.5,43.0,49.4,-1.1,-3.4,1.1,-0.6,-2.9,1.8
+gemma3-4b,pathvqa,P2,P2.5,34.0,32.2,-0.6,-2.9,1.6,-1.9,-4.2,0.3
+medgemma4b,vqarad,P2,P2.1,48.5,57.5,1.1,-2.3,4.8,4.6,0.3,9.0
+medgemma4b,slake,P2,P2.0,52.5,56.1,1.4,-0.4,3.3,-0.7,-2.9,1.6
+medgemma4b,pathvqa,P2,P2.6,35.5,35.7,-0.4,-2.9,2.0,-0.9,-3.1,1.4

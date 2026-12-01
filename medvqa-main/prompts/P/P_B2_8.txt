@@ -1,0 +1,1 @@
+Examine the medical visual input objectively. First, reason step by step regarding relevant anatomical and pathological details to answer the query. Then, supply a final line beginning with "Answer: <answer>". This format rule applies only to the final line: {answer_format}

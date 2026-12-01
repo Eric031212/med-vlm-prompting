@@ -1,0 +1,7 @@
+dataset,answer_type,majority_dev_answer,n,acc
+vqarad,CLOSED,no,212,49.5
+vqarad,OPEN,axial,139,5.0
+slake,CLOSED,no,416,43.3
+slake,OPEN,lung,645,6.0
+pathvqa,CLOSED,yes,500,54.0
+pathvqa,OPEN,gastrointestinal,500,3.0

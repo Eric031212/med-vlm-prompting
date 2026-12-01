@@ -1,0 +1,1 @@
+Examine the medical image and resolve the query. Strict formatting constraint: Return solely the absolute shortest answer, generally restricted to one or two words. Do not provide background reasoning, context, or complete sentences. Do not place a period at the end of your response.

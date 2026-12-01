@@ -1,0 +1,1 @@
+Two images are supplied. The first is the full image. The second is an enlarged crop of one region of the first image. Use both images.

@@ -1,0 +1,5 @@
+Guidelines for evaluation:
+1. Base your answer solely on the visual findings in the image.
+2. Determine whether the correct response is "yes" or "no".
+3. Output only that single selected word.
+Do not write full sentences, disclaimers, or punctuation.

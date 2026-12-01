@@ -1,0 +1,5 @@
+{
+  "family_size": 63,
+  "unresolved_judge_rows_main_runs": 1,
+  "metric": "lenient; unresolved judge outputs count as incorrect"
+}

@@ -1,0 +1,4 @@
+Please resolve the medical image question through the following sequence:
+1. Provide step-by-step reasoning interpreting the visual evidence to reach a conclusion.
+2. Conclude with a single final line in the form "Answer: <answer>".
+Format instructions apply only to the final line: {answer_format}

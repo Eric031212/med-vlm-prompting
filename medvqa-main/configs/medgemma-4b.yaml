@@ -1,0 +1,31 @@
+# MedGemma 1.5 4B on RTX 2080 Ti. 
+model: google/medgemma-1.5-4b-it
+revision: 91850547d9f0b2fdd21aa7c5f4f3d1a8a52c243b
+# 2080 Ti has no native bfloat16; float32 over three GPUs avoids float16 overflow.
+dtype: float32
+device_map: auto
+max_memory_per_gpu_gib: 7
+# Extra keyword arguments for generate(), e.g. a repetition guard. Decide on dev only, then freeze.
+generation_kwargs: {}
+# v2 (dev): short-answer caps 32 -> 64. v3 (dev): every final-answer stage gets 1024 (the pilot's value), because
+# MedGemma sometimes opens a thought segment before answering and 64 tokens cut it off (17 S3 answers).
+# v5 (dev): stop short-answer stages after the first answer line (MedGemma looped to the cap on
+# 11/200 SLAKE S1 answers; only the first line is ever parsed), and record yes/no log-probabilities.
+# v6 (dev): a bare "answer" label line does not count as the first answer line.
+stop_short_answers_at_first_line: true
+yes_no_scoring: true
+max_new_tokens:
+  S0: 512
+  C0: 512
+  S1: 1024
+  S2: 1024
+  S3_observe: 512
+  S3_answer: 1024
+  S4: 1024
+  R0: 1024
+  R0s: 1024
+  S1F: 1024
+self_consistency:
+  k: 5
+  temperature: 0.7
+  top_p: 0.95

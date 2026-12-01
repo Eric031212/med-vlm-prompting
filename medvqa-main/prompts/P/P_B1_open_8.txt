@@ -1,0 +1,1 @@
+Answer the medical visual question using the visual data. Reply with the shortest possible answer, usually one or two words. It is critical that you include no explanation, no sentence structure, and no final period.

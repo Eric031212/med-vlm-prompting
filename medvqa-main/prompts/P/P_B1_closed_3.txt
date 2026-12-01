@@ -1,0 +1,1 @@
+Analyze the visual medical data provided alongside the target question. Respond with a single token representing your conclusion: "yes" or "no". Do not provide any justification, clinical context, or punctuation. The returned text must consist entirely of the single word.

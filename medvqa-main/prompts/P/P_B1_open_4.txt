@@ -1,0 +1,1 @@
+System directive: Provide the shortest possible answer to the medical question using the image evidence. Limit your output to one or two words whenever possible. Zero explanation, zero commentary, no full grammatical sentences, and no terminal punctuation.

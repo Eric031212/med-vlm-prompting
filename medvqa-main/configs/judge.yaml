@@ -1,0 +1,19 @@
+# text-only answer-equivalence judge (scripts/judge.py). Same model as the pilot's judge
+# (validated 21/21 on Gemini outputs); it is re-validated on outputs of local models.
+provider: gemini
+base_url: https://generativelanguage.googleapis.com
+model: gemini-3.5-flash-lite
+thinking_level: low
+max_output_tokens: 1024
+timeout_seconds: 60
+max_retries: 3
+min_interval_seconds: 0.1   # between call starts, across all workers
+workers: 6
+budget_usd: 10.0            # hard cap over the whole judge ledger (all splits, all runs)
+max_calls: 50000
+pricing:
+  # Standard paid tier per 1M tokens (output includes thinking); verified 2026-10-11 for the pilot.
+  # Re-check https://ai.google.dev/gemini-api/docs/pricing before the first paid call.
+  input_per_million: 0.30
+  output_per_million: 2.50
+  source: https://ai.google.dev/gemini-api/docs/pricing

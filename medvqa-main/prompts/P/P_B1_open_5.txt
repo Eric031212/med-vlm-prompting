@@ -1,0 +1,5 @@
+Review the medical visual evidence to answer the question. Format requirements:
+- Deliver the shortest possible answer (generally one or two words).
+- Exclude all explanations and qualifications.
+- Do not use complete sentences.
+- Do not append a final period.

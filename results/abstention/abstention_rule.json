@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "defined_on": "dev S0/S1/C0 outputs only, 2026-11-16",
+  "normalise": "strip whitespace, lowercase, strip trailing/leading . \" ' characters",
+  "abstain_exact": [
+    "uncertain"
+  ],
+  "abstain_regex": "\\b(the answer is|it is) uncertain\\b",
+  "hedge_regex": "\\b(difficult|impossible|not possible|unable|cannot|can ?not|can't)\\b[^.]{0,40}?\\b(determine|diagnose|distinguish|identify|assess|tell)\\b",
+  "note": "abstain = exact token after normalising, or the regex; hedge = secondary descriptive category, only for non-abstentions",
+  "dev_counts": [
+    {
+      "model": "gemma3-4b",
+      "dataset": "vqarad",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 66,
+      "hedge": 0
+    },
+    {
+      "model": "gemma3-4b",
+      "dataset": "vqarad",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "gemma3-4b",
+      "dataset": "slake",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 25,
+      "hedge": 0
+    },
+    {
+      "model": "gemma3-4b",
+      "dataset": "slake",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "gemma3-4b",
+      "dataset": "pathvqa",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 70,
+      "hedge": 0
+    },
+    {
+      "model": "gemma3-4b",
+      "dataset": "pathvqa",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "medgemma4b",
+      "dataset": "vqarad",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 17
+    },
+    {
+      "model": "medgemma4b",
+      "dataset": "vqarad",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "medgemma4b",
+      "dataset": "slake",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 8
+    },
+    {
+      "model": "medgemma4b",
+      "dataset": "slake",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "medgemma4b",
+      "dataset": "pathvqa",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 3,
+      "hedge": 46
+    },
+    {
+      "model": "medgemma4b",
+      "dataset": "pathvqa",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 1
+    },
+    {
+      "model": "qwen25vl7b",
+      "dataset": "vqarad",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 73,
+      "hedge": 0
+    },
+    {
+      "model": "qwen25vl7b",
+      "dataset": "vqarad",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "qwen25vl7b",
+      "dataset": "slake",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 55,
+      "hedge": 0
+    },
+    {
+      "model": "qwen25vl7b",
+      "dataset": "slake",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "qwen25vl7b",
+      "dataset": "pathvqa",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 153,
+      "hedge": 0
+    },
+    {
+      "model": "qwen25vl7b",
+      "dataset": "pathvqa",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "huatuo7b",
+      "dataset": "vqarad",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 35,
+      "hedge": 0
+    },
+    {
+      "model": "huatuo7b",
+      "dataset": "vqarad",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "huatuo7b",
+      "dataset": "slake",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 44,
+      "hedge": 0
+    },
+    {
+      "model": "huatuo7b",
+      "dataset": "slake",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "huatuo7b",
+      "dataset": "pathvqa",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 97,
+      "hedge": 0
+    },
+    {
+      "model": "huatuo7b",
+      "dataset": "pathvqa",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "lingshu7b",
+      "dataset": "vqarad",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "lingshu7b",
+      "dataset": "vqarad",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "lingshu7b",
+      "dataset": "slake",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "lingshu7b",
+      "dataset": "slake",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "lingshu7b",
+      "dataset": "pathvqa",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 1,
+      "hedge": 0
+    },
+    {
+      "model": "lingshu7b",
+      "dataset": "pathvqa",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "gemma3-27b",
+      "dataset": "vqarad",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 69,
+      "hedge": 0
+    },
+    {
+      "model": "gemma3-27b",
+      "dataset": "vqarad",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "gemma3-27b",
+      "dataset": "slake",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 33,
+      "hedge": 0
+    },
+    {
+      "model": "gemma3-27b",
+      "dataset": "slake",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "gemma3-27b",
+      "dataset": "pathvqa",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 68,
+      "hedge": 0
+    },
+    {
+      "model": "gemma3-27b",
+      "dataset": "pathvqa",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "medgemma27b",
+      "dataset": "vqarad",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 2,
+      "hedge": 0
+    },
+    {
+      "model": "medgemma27b",
+      "dataset": "vqarad",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "medgemma27b",
+      "dataset": "slake",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 2
+    },
+    {
+      "model": "medgemma27b",
+      "dataset": "slake",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    },
+    {
+      "model": "medgemma27b",
+      "dataset": "pathvqa",
+      "strategy": "S0",
+      "n": 200,
+      "abstain": 5,
+      "hedge": 1
+    },
+    {
+      "model": "medgemma27b",
+      "dataset": "pathvqa",
+      "strategy": "S1",
+      "n": 200,
+      "abstain": 0,
+      "hedge": 0
+    }
+  ]
+}

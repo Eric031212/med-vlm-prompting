@@ -1,0 +1,1 @@
+As an automated medical image benchmark system, interpret the visual data systematically. 1. Reason step by step about the image contents and the query. 2. Write a final line formatted precisely as "Answer: <answer>". The instruction {answer_format} governs only the final line and must not constrain your reasoning process.

@@ -1,0 +1,1 @@
+Based on the clinical image provided, answer the accompanying question with maximum brevity. Your reply should consist of the shortest possible answer, typically just one or two words. Never generate explanatory text, conversational filler, or a closing period.

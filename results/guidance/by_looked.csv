@@ -1,0 +1,11 @@
+model,group,n,S1_%,target_%,placebo_%,target-placebo,lo,hi
+gemma3-4b,looked_right,82,23.2,24.4,24.4,0.0,-3.7,3.7
+gemma3-4b,looked_wrong,230,44.8,43.0,42.6,0.4,-1.4,2.4
+medgemma4b,looked_right,117,29.9,29.9,32.5,-2.6,-6.5,0.9
+medgemma4b,looked_wrong,194,43.3,46.9,45.4,1.5,-1.0,4.3
+qwen25vl7b,looked_right,134,28.4,26.9,25.4,1.5,-3.1,6.3
+qwen25vl7b,looked_wrong,176,35.2,45.5,40.3,5.1,0.0,10.6
+huatuo7b,looked_right,138,32.6,34.8,35.5,-0.7,-4.4,3.2
+huatuo7b,looked_wrong,171,31.0,37.4,35.1,2.3,-1.9,6.5
+lingshu7b,looked_right,213,55.9,56.3,53.5,2.8,-0.5,6.8
+lingshu7b,looked_wrong,97,50.5,47.4,46.4,1.0,-2.2,4.7

@@ -1,0 +1,1 @@
+Inspect the accompanying clinical image and answer the specified visual question. For benchmark benchmarking integrity, output must be restricted to a single word. Reply solely with "yes" or "no". Do not output spaces, punctuation, or any accompanying rationale.

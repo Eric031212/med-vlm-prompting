@@ -1,0 +1,1 @@
+Address the medical visual question by first laying out a step-by-step chain of thought analyzing the image. When finished, write a final line formatted as "Answer: <answer>". Ensure the restriction {answer_format} is applied only to the final line, leaving your reasoning steps entirely free-form.

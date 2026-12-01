@@ -1,0 +1,211 @@
+{
+  "rule": "drop_top3",
+  "mean_auc": {
+    "raw": 0.6021720116618076,
+    "drop_top1": 0.6093811814040586,
+    "drop_top3": 0.6169502595587434,
+    "clip_p99": 0.6083819241982508
+  },
+  "per_run": {
+    "gemma3-4b-slake-dev-v3b__S1": {
+      "n": 70,
+      "median_top_cell_share": 0.21575537038382256,
+      "raw": {
+        "auc_true_vs_placebo": 0.5292857142857142,
+        "looked_right": 0.11428571428571428,
+        "placebo_looked_right": 0.07142857142857142,
+        "n_valid": 70
+      },
+      "drop_top1": {
+        "auc_true_vs_placebo": 0.5352040816326531,
+        "looked_right": 0.17142857142857143,
+        "placebo_looked_right": 0.08571428571428572,
+        "n_valid": 70
+      },
+      "drop_top3": {
+        "auc_true_vs_placebo": 0.5458163265306123,
+        "looked_right": 0.2857142857142857,
+        "placebo_looked_right": 0.21428571428571427,
+        "n_valid": 70
+      },
+      "clip_p99": {
+        "auc_true_vs_placebo": 0.5439795918367347,
+        "looked_right": 0.17142857142857143,
+        "placebo_looked_right": 0.11428571428571428,
+        "n_valid": 70
+      }
+    },
+    "gemma3-4b-slake-dev-v3b__S2": {
+      "n": 70,
+      "median_top_cell_share": 0.36897462000234293,
+      "raw": {
+        "auc_true_vs_placebo": 0.6115306122448979,
+        "looked_right": 0.0,
+        "placebo_looked_right": 0.0,
+        "n_valid": 70
+      },
+      "drop_top1": {
+        "auc_true_vs_placebo": 0.6190816326530613,
+        "looked_right": 0.04285714285714286,
+        "placebo_looked_right": 0.014285714285714285,
+        "n_valid": 70
+      },
+      "drop_top3": {
+        "auc_true_vs_placebo": 0.6225510204081632,
+        "looked_right": 0.11428571428571428,
+        "placebo_looked_right": 0.014285714285714285,
+        "n_valid": 70
+      },
+      "clip_p99": {
+        "auc_true_vs_placebo": 0.6194897959183674,
+        "looked_right": 0.05714285714285714,
+        "placebo_looked_right": 0.014285714285714285,
+        "n_valid": 70
+      }
+    },
+    "medgemma4b-slake-dev-v3b__S1": {
+      "n": 70,
+      "median_top_cell_share": 0.381114293931055,
+      "raw": {
+        "auc_true_vs_placebo": 0.5901020408163266,
+        "looked_right": 0.04285714285714286,
+        "placebo_looked_right": 0.0,
+        "n_valid": 70
+      },
+      "drop_top1": {
+        "auc_true_vs_placebo": 0.6029591836734693,
+        "looked_right": 0.18571428571428572,
+        "placebo_looked_right": 0.04285714285714286,
+        "n_valid": 70
+      },
+      "drop_top3": {
+        "auc_true_vs_placebo": 0.5990816326530612,
+        "looked_right": 0.22857142857142856,
+        "placebo_looked_right": 0.1,
+        "n_valid": 70
+      },
+      "clip_p99": {
+        "auc_true_vs_placebo": 0.598265306122449,
+        "looked_right": 0.18571428571428572,
+        "placebo_looked_right": 0.05714285714285714,
+        "n_valid": 70
+      }
+    },
+    "qwen25vl7b-slake-dev-v3b__S1": {
+      "n": 70,
+      "median_top_cell_share": 0.0646674961071998,
+      "raw": {
+        "auc_true_vs_placebo": 0.548469387755102,
+        "looked_right": 0.4,
+        "placebo_looked_right": 0.3,
+        "n_valid": 70
+      },
+      "drop_top1": {
+        "auc_true_vs_placebo": 0.5498979591836735,
+        "looked_right": 0.44285714285714284,
+        "placebo_looked_right": 0.35714285714285715,
+        "n_valid": 70
+      },
+      "drop_top3": {
+        "auc_true_vs_placebo": 0.5625918924595673,
+        "looked_right": 0.5072463768115942,
+        "placebo_looked_right": 0.391304347826087,
+        "n_valid": 69
+      },
+      "clip_p99": {
+        "auc_true_vs_placebo": 0.5545918367346939,
+        "looked_right": 0.4714285714285714,
+        "placebo_looked_right": 0.37142857142857144,
+        "n_valid": 70
+      }
+    },
+    "qwen25vl7b-slake-dev-v3b__S2": {
+      "n": 70,
+      "median_top_cell_share": 0.03369288058372476,
+      "raw": {
+        "auc_true_vs_placebo": 0.5521428571428572,
+        "looked_right": 0.5428571428571428,
+        "placebo_looked_right": 0.35714285714285715,
+        "n_valid": 70
+      },
+      "drop_top1": {
+        "auc_true_vs_placebo": 0.5680612244897959,
+        "looked_right": 0.5857142857142857,
+        "placebo_looked_right": 0.4,
+        "n_valid": 70
+      },
+      "drop_top3": {
+        "auc_true_vs_placebo": 0.5798151648813274,
+        "looked_right": 0.5942028985507246,
+        "placebo_looked_right": 0.43478260869565216,
+        "n_valid": 69
+      },
+      "clip_p99": {
+        "auc_true_vs_placebo": 0.5607142857142857,
+        "looked_right": 0.5714285714285714,
+        "placebo_looked_right": 0.42857142857142855,
+        "n_valid": 70
+      }
+    },
+    "huatuo7b-slake-dev-v3b__S1": {
+      "n": 70,
+      "median_top_cell_share": 0.04747497719412507,
+      "raw": {
+        "auc_true_vs_placebo": 0.6431632653061224,
+        "looked_right": 0.38571428571428573,
+        "placebo_looked_right": 0.22857142857142856,
+        "n_valid": 70
+      },
+      "drop_top1": {
+        "auc_true_vs_placebo": 0.6428271371560597,
+        "looked_right": 0.391304347826087,
+        "placebo_looked_right": 0.2463768115942029,
+        "n_valid": 69
+      },
+      "drop_top3": {
+        "auc_true_vs_placebo": 0.6443555363321799,
+        "looked_right": 0.4117647058823529,
+        "placebo_looked_right": 0.2647058823529412,
+        "n_valid": 68
+      },
+      "clip_p99": {
+        "auc_true_vs_placebo": 0.6433673469387755,
+        "looked_right": 0.4,
+        "placebo_looked_right": 0.24285714285714285,
+        "n_valid": 70
+      }
+    },
+    "lingshu7b-slake-dev-v3b__S1": {
+      "n": 70,
+      "median_top_cell_share": 0.055280053837859236,
+      "raw": {
+        "auc_true_vs_placebo": 0.7405102040816327,
+        "looked_right": 0.6857142857142857,
+        "placebo_looked_right": 0.2857142857142857,
+        "n_valid": 70
+      },
+      "drop_top1": {
+        "auc_true_vs_placebo": 0.7476370510396976,
+        "looked_right": 0.6666666666666666,
+        "placebo_looked_right": 0.2753623188405797,
+        "n_valid": 69
+      },
+      "drop_top3": {
+        "auc_true_vs_placebo": 0.7644402436462928,
+        "looked_right": 0.6956521739130435,
+        "placebo_looked_right": 0.2898550724637681,
+        "n_valid": 69
+      },
+      "clip_p99": {
+        "auc_true_vs_placebo": 0.738265306122449,
+        "looked_right": 0.6857142857142857,
+        "placebo_looked_right": 0.2857142857142857,
+        "n_valid": 70
+      }
+    }
+  },
+  "layer": "last",
+  "criterion": "mean AUC true vs 180-degree placebo on dev, no answers used; ties within 0.005 go to the simpler rule",
+  "chosen_at": "2026-10-31T01:22:40.139192+00:00",
+  "signed_by": "AI-assisted review (not a human inspection)"
+}

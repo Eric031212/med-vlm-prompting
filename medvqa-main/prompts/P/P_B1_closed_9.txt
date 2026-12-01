@@ -1,0 +1,1 @@
+Analyze the supplied biomedical image to determine the answer to the associated question. This task requires an uncompromising output format: return exactly one word, "yes" or "no", and nothing else. Ensure no additional characters or conversational filler are generated.

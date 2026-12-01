@@ -1,0 +1,1 @@
+Respond to the medical image query using the minimal number of tokens possible. The answer must be the shortest possible answer, usually one or two words. Do not justify your decision, do not elaborate, and do not end with a period.

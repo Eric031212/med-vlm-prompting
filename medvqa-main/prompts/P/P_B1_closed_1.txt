@@ -1,0 +1,1 @@
+Examine the provided medical image to address the query. This is a strict binary classification evaluation. 1. Base your determination solely on the image features. 2. Respond with either "yes" or "no". 3. Output nothing else—no sentences, formatting, or extra words are permitted.
